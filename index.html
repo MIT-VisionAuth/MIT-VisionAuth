@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VisionAuth: attendance from a few class photos</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">
+    <!-- Your logo: remove the comment marks on the next line -->
+    <!-- <img src="images/logo.png" alt="" height="36"> -->
+    VisionAuth
+  </a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav">
+    <a href="#problem">Problem</a>
+    <a href="#solution">Solution</a>
+    <a href="#dashboards">Dashboards</a>
+    <a href="#colleges">Colleges</a>
+    <a href="#sponsors">Sponsors</a>
+    <a href="#feedback">Feedback</a>
+    <a href="#about">About us</a>
+    <a href="#contact">Contact us</a>
+  </nav>
+  <a class="btn" data-signin href="login.html">Get started</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div>
+      <h1>Mark the whole class present from a few photos</h1>
+      <p>Faculty take 3–5 pictures of the classroom. VisionAuth recognises each student’s face, marks attendance in 1–2 minutes and updates everyone’s score in real time.</p>
+      <a class="btn" data-signin href="login.html">Get started</a>
+    </div>
+    <figure class="room">
+      <div id="seats" aria-hidden="true"></div>
+      <figcaption><span id="count" aria-live="polite"></span> <button class="link" id="replay">Replay demo</button></figcaption>
+    </figure>
+  </section>
+
+  <ul class="stats">
+    <li><b data-count="8">8</b>face angles per student</li>
+    <li><b>3–5</b>class photos per lecture</li>
+    <li><b>1–2 min</b>to mark attendance</li>
+    <li><b data-count="4">4</b>role dashboards</li>
+  </ul>
+
+  <section id="problem">
+    <h2>Roll call eats lecture time</h2>
+    <p class="big">In a large classroom, taking attendance can use more than 8 crucial minutes of a lecture.</p>
+    <p>That is time faculty could spend teaching. Students also often learn about a wrong entry much later, when it is harder to correct.</p>
+  </section>
+
+  <section id="solution">
+    <h2>How VisionAuth works</h2>
+    <ol class="steps">
+      <li><h3>Student profile is created</h3><p>The student or college administration adds the academic details and 8 face images from different angles.</p></li>
+      <li><h3>Records are organised</h3><p>The backend stores each profile and sorts it by batch, division and practical group.</p></li>
+      <li><h3>Faculty are connected</h3><p>Faculty register and are linked to their assigned subjects.</p></li>
+      <li><h3>Class photos are taken</h3><p>The faculty member clicks 3–5 photos, and attendance is marked within 1–2 minutes.</p></li>
+      <li><h3>Scores update live</h3><p>After saving, faculty and students see the new score. Students can check their status and raise a mismatch early.</p></li>
+    </ol>
+  </section>
+
+  <section id="dashboards">
+    <h2>One dashboard for every role</h2>
+    <div class="tabs" role="group" aria-label="Choose a dashboard">
+      <button data-role="student" aria-pressed="true">Student</button>
+      <button data-role="faculty" aria-pressed="false">Faculty</button>
+      <button data-role="hod" aria-pressed="false">HOD</button>
+      <button data-role="admin" aria-pressed="false">Admin</button>
+    </div>
+    <div id="gallery"></div>
+  </section>
+
+  <section id="colleges">
+    <h2>Colleges we work with</h2>
+    <p class="big" id="college-count"></p>
+    <ul class="logos" id="college-list"></ul>
+  </section>
+
+  <section id="sponsors">
+    <h2>Our sponsors</h2>
+    <ul class="logos" id="sponsor-list"></ul>
+    <a class="btn" data-enquire="Sponsorship enquiry">Become a sponsor</a>
+  </section>
+
+  <section id="faq">
+    <h2>Common questions</h2>
+    <details><summary>Who creates a student profile?</summary><p>Either the student or the college administration, with academic details and 8 face images.</p></details>
+    <details><summary>How many photos does faculty need to take?</summary><p>3 to 5 photos of the class.</p></details>
+    <details><summary>What if a student is marked wrongly?</summary><p>Students see their status after attendance is saved, so they can raise it with the faculty early.</p></details>
+    <details><summary>How can our college try VisionAuth?</summary><p><a data-enquire="College enquiry">Email us</a> with your college name.</p></details>
+  </section>
+
+  <section id="feedback">
+    <h2>Send us feedback</h2>
+    <form id="fb">
+      <label>Name <input name="name" required></label>
+      <label>Email <input name="email" type="email" required></label>
+      <label>I am a
+        <select name="role"><option>Student</option><option>Faculty</option><option>HOD</option><option>Admin</option><option>Visitor</option></select>
+      </label>
+      <label>Rating
+        <select name="rating"><option>5 (excellent)</option><option>4</option><option>3</option><option>2</option><option>1 (poor)</option></select>
+      </label>
+      <label class="wide">Your feedback <textarea name="message" rows="4" required></textarea></label>
+      <button class="btn" type="submit">Email feedback</button>
+      <p id="status" class="wide" role="status"></p>
+    </form>
+  </section>
+
+  <section id="about">
+    <h2>About us</h2>
+    <p>We are students of the 2024–28 batch, CSE (AIML), building VisionAuth to give teaching time back to classrooms.</p>
+    <!-- Edit names and roles -->
+    <ul class="team">
+      <li><h3>Your name</h3><p>Project role</p></li>
+      <li><h3>Gayatri G.</h3><p>Student dashboard</p></li>
+      <li><h3>Suyash</h3><p>Faculty dashboard</p></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Contact us</h2>
+    <p>Support: <a data-mail></a></p>
+    <p class="social">
+      <a data-social="linkedin">LinkedIn</a>
+      <a data-social="instagram">Instagram</a>
+      <a data-social="github">GitHub</a>
+    </p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> VisionAuth</footer>
+<script src="script.js"></script>
+</body>
+</html>
