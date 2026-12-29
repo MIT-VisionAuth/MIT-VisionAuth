@@ -1,6 +1,6 @@
 // Edit these with your real links
 const CONFIG = {
-  signInUrl: '..\\Signup-in-Page\\index.html',
+  signInUrl: '..\\Signup-in-Page',
   email: 'support@example.com',
   // Add only real names, e.g. { name: 'ABC College', logo: 'images/abc.png' } (logo is optional)
   colleges: [
